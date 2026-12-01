@@ -13,7 +13,7 @@ void total_sum(int arr[][3] , int row , int col) {
         }
     }
 
-    printf(" %d " , sum);
+    printf("%d" , sum);
 }
 
 int main() {
